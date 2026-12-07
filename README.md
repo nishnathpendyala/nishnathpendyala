@@ -2,7 +2,9 @@
 
 ### B.S. Behavioral Neuroscience @ University of Virginia
 
-**Now building https://www.tujora.com/ an independent simulation benchmark for surgical robots.**
+**Now building https://www.tujora.com/ **
+
+**an independent simulation benchmark for surgical robots.**
 
 ---
 
