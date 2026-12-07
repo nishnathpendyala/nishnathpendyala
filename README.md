@@ -1,10 +1,8 @@
 # Nishnath Pendyala
 
-### Behavioral Neuroscience @ University of Virginia
+### B.S. Behavioral Neuroscience @ University of Virginia
 
-**Building [Tujora](https://www.tujora.com/), an independent simulation benchmark for surgical robots.**
-
-I’m working on a deceptively simple question: once a surgical robot reaches a target, how much room does it actually have to move?
+**Now building https://www.tujora.com/ an independent simulation benchmark for surgical robots.**
 
 ---
 
